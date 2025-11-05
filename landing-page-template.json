@@ -1,0 +1,207 @@
+{
+  "meta": {
+    "title": "State of Mind - Subliminares para Transformação Mental",
+    "description": "Reprograme seu subconsciente e alinhe sua energia com a realidade que você deseja. Áudios subliminares para manifestação, autoestima, abundância e transformação profunda.",
+    "author": "State of Mind"
+  },
+  "branding": {
+    "productName": "State of Mind",
+    "tagline": "Transforme drasticamente a sua vida.",
+    "logo": null
+  },
+  "theme": {
+    "primaryColor": "270 50% 45%",
+    "accentColor": "330 70% 70%",
+    "fontFamily": "Poppins"
+  },
+  "hero": {
+    "headline": {
+      "line1": "Mude seu estado mental.",
+      "line2": "Alinhe sua energia.",
+      "line3": "Transforme sua realidade."
+    },
+    "subheadline": "Os áudios subliminares do State of Mind foram criados para elevar sua frequência e colocar você no estado da versão que já vive o que deseja.",
+    "ctaButton": {
+      "text": "Entrar para o State of Mind agora",
+      "action": "https://pay.cakto.com.br/95cp3db_513376"
+    },
+    "trustText": "Acesso vitalício • Transformação comprovada",
+    "backgroundImage": "hero-meditation.jpg"
+  },
+  "painSection": {
+    "headline": "Você já tentou manifestar... mas nada muda?",
+    "paragraphs": [
+      "A verdade é que <strong>a realidade responde ao seu estado mental</strong> — não aos seus desejos. Você pode querer algo com toda a força, mas se o seu subconsciente não está alinhado com essa realidade, você continua travado no mesmo ciclo.",
+      "É por isso que a maioria das técnicas de manifestação falham. Elas tentam mudar o exterior, mas <strong>o verdadeiro poder está em reprogramar o código interno</strong> — o seu estado de ser, as crenças profundas, a frequência emocional que você carrega diariamente."
+    ]
+  },
+  "howItWorks": {
+    "headline": "Como Funciona",
+    "subheadline": "Três passos simples para transformar seu estado mental",
+    "steps": [
+      {
+        "icon": "brain",
+        "title": "Escolha o áudio certo",
+        "description": "Selecione o subliminal alinhado com a área que você deseja transformar na sua vida."
+      },
+      {
+        "icon": "headphones",
+        "title": "Ouça diariamente",
+        "description": "Apenas alguns minutos por dia são suficientes para começar a reprogramação do seu subconsciente."
+      },
+      {
+        "icon": "transform",
+        "title": "Observe a transformação",
+        "description": "Sinta sua energia mudar, seus pensamentos se alinharem, e sua realidade começar a responder."
+      }
+    ]
+  },
+  "modules": {
+    "headline": "Módulos Disponíveis",
+    "subheadline": "Cada subliminal foi criado para uma área específica da sua vida",
+    "items": [
+      {
+        "icon": "Sparkles",
+        "title": "Lifestyle",
+        "description": "Eleve seu estilo de vida e alinhe-se com a versão premium de si mesmo"
+      },
+      {
+        "icon": "DollarSign",
+        "title": "Vida Profissional",
+        "description": "Alcance sucesso e prosperidade na sua carreira"
+      },
+      {
+        "icon": "Brain",
+        "title": "Mentalidade",
+        "description": "Desenvolva uma mente forte, focada e resiliente"
+      },
+      {
+        "icon": "Zap",
+        "title": "Arquétipos",
+        "description": "Incorpore arquétipos poderosos e transforme sua energia"
+      },
+      {
+        "icon": "Heart",
+        "title": "Pessoa Específica",
+        "description": "Manifeste conexões profundas com pessoas específicas"
+      },
+      {
+        "icon": "Sparkles",
+        "title": "Aparência Desejada",
+        "description": "Alinhe sua energia com a aparência física que você deseja"
+      },
+      {
+        "icon": "Brain",
+        "title": "Acadêmico",
+        "description": "Potencialize seu desempenho nos estudos e aprendizado"
+      },
+      {
+        "icon": "Heart",
+        "title": "Vida Social",
+        "description": "Desenvolva carisma e conexões sociais autênticas"
+      },
+      {
+        "icon": "Flower",
+        "title": "Emocional e Espiritual",
+        "description": "Encontre equilíbrio emocional e conexão espiritual profunda"
+      },
+      {
+        "icon": "Zap",
+        "title": "Saúde Física e Emocional",
+        "description": "Promova bem-estar integral do corpo e mente"
+      }
+    ],
+    "ctaButton": {
+      "text": "Explorar todos os áudios",
+      "action": "https://pay.cakto.com.br/95cp3db_513376"
+    }
+  },
+  "bonusSection": {
+    "headline": "Bônus Exclusivos Inclusos",
+    "subheadline": "Maximize seus resultados com acesso a recursos premium",
+    "items": [
+      {
+        "icon": "Users",
+        "title": "Comunidade VIP no WhatsApp",
+        "description": "Grupo exclusivo de networking com pessoas comprometidas com transformação. Troque experiências, receba suporte e acelere seus resultados.",
+        "value": "R$ 97"
+      },
+      {
+        "icon": "Sparkles",
+        "title": "Subliminais Personalizados",
+        "description": "Receba subliminais customizados para suas necessidades específicas. Reprogramação sob medida para seus objetivos únicos.",
+        "value": "R$ 197"
+      }
+    ]
+  },
+  "powerSection": {
+    "headline": "O Poder dos Subliminares",
+    "paragraphs": [
+      "Seu subconsciente é o código que cria sua realidade. Ele opera em um nível muito mais profundo do que a mente consciente — controlando suas crenças, emoções, comportamentos e até mesmo a frequência energética que você emite.",
+      "Quando você muda esse código, <strong>tudo muda também</strong>. É assim que pessoas transformam suas vidas radicalmente — não por força de vontade, mas por reprogramação interna.",
+      "Os subliminares funcionam porque <strong>contornam a resistência da mente consciente</strong> e instalam novas crenças diretamente onde importa: no subconsciente."
+    ],
+    "image": "energy-transformation.jpg"
+  },
+  "testimonials": {
+    "headline": "Quem Já Transformou",
+    "subheadline": "Milhares de pessoas já mudaram seu estado mental",
+    "items": [
+      {
+        "text": "Minha energia mudou completamente em poucos dias. Sinto que finalmente estou alinhada com quem eu sempre soube que era.",
+        "author": "Carolina M."
+      },
+      {
+        "text": "Comecei a ver resultados que eu tentava manifestar há anos. A diferença é que agora eu SINTO a mudança internamente.",
+        "author": "Rafael S."
+      },
+      {
+        "text": "É impressionante como meus pensamentos mudaram naturalmente. Não é força, é um estado novo que simplesmente se instalou.",
+        "author": "Júlia L."
+      }
+    ]
+  },
+  "finalCTA": {
+    "headline": {
+      "line1": "Pare de duvidar.",
+      "line2": "Comece a assumir o que é seu."
+    },
+    "subheadline": "Sua nova realidade já existe — você só precisa alinhar sua mente.",
+    "pricing": {
+      "installments": "5x de R$ 13,40",
+      "totalAmount": "67",
+      "currency": "R$",
+      "frequency": "ou R$ 67 à vista"
+    },
+    "benefits": [
+      "Acesso vitalício a todos os subliminares",
+      "Novos áudios adicionados mensalmente",
+      "Comunidade exclusiva de membros",
+      "Suporte dedicado para sua jornada"
+    ],
+    "ctaButton": {
+      "text": "Entrar para o State of Mind agora",
+      "action": "https://pay.cakto.com.br/95cp3db_513376"
+    },
+    "guarantee": "Acesso imediato • Garantia de 7 dias"
+  },
+  "footer": {
+    "brandName": "State of Mind",
+    "tagline": "Transforme drasticamente a sua vida.",
+    "links": [
+      {
+        "text": "Termos de Uso",
+        "url": "#termos"
+      },
+      {
+        "text": "Privacidade",
+        "url": "#privacidade"
+      },
+      {
+        "text": "Contato",
+        "url": "#contato"
+      }
+    ],
+    "copyright": "© 2025 State of Mind. Todos os direitos reservados."
+  }
+}
